@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CGi_gZ4ChEO4kpDmnLuaIg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ae662684-be1e-49e1-add9-c2cb58fc27a6" CvTextArea="37, 321, 71, 19" CvTextArgument="Save as" CvType="Text" DesignTimeRectangle="37, 321, 71, 19" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="e76ae688-a902-44bf-90d6-f9e1c1957738" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title='PopupHost' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="082c3a0b0c14e12817abc681e27f6cda.png" xmlns="">08th1q4JOOkKvnSmo14PaAw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

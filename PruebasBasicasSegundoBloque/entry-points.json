@@ -1,0 +1,10 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "PracticaExtraerMail.xaml",
+      "uniqueId": "2394ed7f-e7be-461c-a8b0-3973dc5ba2f0",
+      "type": "process"
+    }
+  ]
+}

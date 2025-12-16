@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4WlTu42hWEiKF-s0UdMA7w" Reference="MUENbd10rUKHiMOKKaV0hw/VTA4c79t-kyfzV401tlaBQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/employees" CVScreenId="e926c685-5029-4ff6-9ce5-79d9164d439d" DesignTimeRectangle="700, 358, 519, 25" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='candidateName' tag='DIV' /&gt;" Guid="28485c46-8aeb-4c1e-9cd2-d09f7d114e3a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Employees' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="74937dc5b9ef3ed3c65a2cdc22f9fb74.png" xmlns="">0-nmfqt49L0CG01_BWdZHeA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

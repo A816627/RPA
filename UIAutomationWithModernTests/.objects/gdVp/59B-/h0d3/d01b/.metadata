@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Transaction #",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "d01bmUaCeEWBHU3DKvZCzA",
+  "Reference": "BIX4flyYZEGMB-s5aaylkQ/d01bmUaCeEWBHU3DKvZCzA",
+  "ParentRef": "BIX4flyYZEGMB-s5aaylkQ/h0d3nKa2y0yld_87eVBx8w",
+  "Created": "2025-09-19T06:49:06.193479Z",
+  "Updated": "2025-09-19T06:49:06.193479Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

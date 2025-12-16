@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Automation Challenge - OCR",
+  "Type": "Screen",
+  "Id": "UwTd-bgHwUGbO3Fp3_NUvg",
+  "Reference": "wtKbjXfFik-VzsYYfIXDZg/UwTd-bgHwUGbO3Fp3_NUvg",
+  "ParentRef": "wtKbjXfFik-VzsYYfIXDZg/w3rfXDeIbkujUubsptIJvg",
+  "Created": "2025-10-22T10:34:54.3039472Z",
+  "Updated": "2025-10-22T10:34:54.3039472Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

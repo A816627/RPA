@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Amazon  Deals",
+  "Type": "Screen",
+  "Id": "zxzKYcxC0Um3OMJtRTBjIA",
+  "Reference": "AVrQuHl5Xk-TsHTEQOsqpQ/zxzKYcxC0Um3OMJtRTBjIA",
+  "ParentRef": "AVrQuHl5Xk-TsHTEQOsqpQ/z8Ro614BL06mVX_Rs9WCIg",
+  "Created": "2025-10-23T15:44:23.9243523Z",
+  "Updated": "2025-10-23T15:44:23.9243523Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

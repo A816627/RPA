@@ -1,0 +1,13 @@
+﻿{
+  "Name": "no leída, yo, Notificac…",
+  "Type": "Element",
+  "Id": "32naKVOhLE-qFgT4we7geQ",
+  "Reference": "wtKbjXfFik-VzsYYfIXDZg/32naKVOhLE-qFgT4we7geQ",
+  "ParentRef": "wtKbjXfFik-VzsYYfIXDZg/rTX2ZQZ7YkSw0fRy-Jasxg",
+  "Created": "2025-10-23T08:12:53.7096244Z",
+  "Updated": "2025-10-23T08:12:53.7096244Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

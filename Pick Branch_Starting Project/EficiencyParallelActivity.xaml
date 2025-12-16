@@ -1,0 +1,63 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="EficiencyParallelActivity" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="EficiencyParallelActivity_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="Segun la siguientes definicones generar un caso que con la Asincronia aumente considerablemente la eficiencia: Here are some use cases where asynchronous activities can be beneficial in automation workflows: &#xD;&#xA;&#xD;&#xA;Data retrieval and processing&#xD;&#xA;When fetching data from multiple sources or APIs, asynchronous activities can be used to make concurrent requests, speeding up the data retrieval and processing tasks. &#xD;&#xA;&#xD;&#xA;File operations&#xD;&#xA;When performing operations like copying, moving, or deleting files in bulk, using asynchronous activities can help improve the overall speed and efficiency of the file handling process. &#xD;&#xA;&#xD;&#xA;Web scraping&#xD;&#xA;Asynchronous activities can be employed for scraping data from multiple web pages simultaneously, reducing the overall execution time of the scraping task. &#xD;&#xA;&#xD;&#xA;Database operations&#xD;&#xA;When executing database operations such as querying, updating, or inserting data into multiple tables or databases, asynchronous activities can be used to parallelize the tasks and improve overall database performance. &#xD;&#xA;&#xD;&#xA;API integrations&#xD;&#xA;Asynchronous activities are valuable in scenarios where multiple API calls need to be made concurrently, enabling efficient integration with external systems and reducing response time.&#xD;&#xA;&#xD;&#xA;Long-Running tasks&#xD;&#xA;For tasks that require substantial processing time, such as large-scale data transformations or complex calculations, asynchronous activities can be utilized to perform the operations in the background while allowing the workflow to continue with other tasks. &#xD;&#xA;&#xD;&#xA;Distributed processing&#xD;&#xA;In scenarios where automation processes need to be executed across multiple machines or robots, asynchronous activities enable parallel execution, maximizing resource utilization and reducing the overall execution time. " DisplayName="EficiencyParallelActivity" sap:VirtualizedContainerService.HintSize="923.2,527.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+  </Sequence>
+</Activity>

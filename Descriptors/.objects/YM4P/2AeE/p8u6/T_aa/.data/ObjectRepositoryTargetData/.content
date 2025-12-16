@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mbeYty-7R0WIIif2KS2iDA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpachallenge.com/movieSearch" CVScreenId="e05d3f98-12e9-4891-9f00-b9fe407fc76b" CvElementArea="526, 282, 691, 57" CvType="InputBox" DesignTimeRectangle="533, 346, 688, 58" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='form-control col s6 m6 l6 ng-pristine ng-valid ng-touched' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="044d9389-8515-4d73-8be4-252fa98c69ff" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Rpa Challenge' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e05d3f98-12e9-4891-9f00-b9fe407fc76b" DesignTimeRectangle="9, 182, 1901, 80" FullSelectorArgument="&lt;webctrl tag='DIV' innertext='RPA ChallengeInput FormsShortest PathMovie SearchInvoice ExtractionRPA Stock Market' idx='2' /&gt;" Guid="318ed916-6da0-42e2-af43-68f9c0810c7c" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a3b0ad58d4805af9a4c4252afb451df9.png" xmlns="">0JowIr57tfkOBgU0aCsBwpg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

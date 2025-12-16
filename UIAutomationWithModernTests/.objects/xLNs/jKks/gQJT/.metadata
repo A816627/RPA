@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Rpa Challenge",
+  "Type": "Screen",
+  "Id": "gQJT3xmEFEOHijl5btgatA",
+  "Reference": "BIX4flyYZEGMB-s5aaylkQ/gQJT3xmEFEOHijl5btgatA",
+  "ParentRef": "BIX4flyYZEGMB-s5aaylkQ/jKks5VeVp0C6gn4Aer8Yig",
+  "Created": "2025-09-10T08:43:16.8664668Z",
+  "Updated": "2025-09-10T08:43:16.8664668Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

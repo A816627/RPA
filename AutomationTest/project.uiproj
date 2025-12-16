@@ -1,0 +1,6 @@
+{
+  "Name": "AutomationTest",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Text.xaml"
+}

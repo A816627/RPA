@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kj-_HF-eWkaoh1wluYHrWA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mail.google.com/mail/u/0" CVScreenId="1ec95d14-8be8-4ae5-9a37-03a71c4be55f" CvElementArea="499, 761, 214, 60" CvTextArea="566, 780, 108, 24" CvTextArgument="Responder" CvType="Button" DesignTimeRectangle="504, 765, 206, 52" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='presentation' parentid='avWBGd-14' tag='TABLE' /&gt;&lt;webctrl class='bHC-Q' parentid='sjs_3' tableRow='1' tag='SPAN' /&gt;" Guid="0416bceb-b25d-47c6-8191-8a913f0d93e1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Notificación Real - ihvamaroyanes@gmail.com - Gmail' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1ec95d14-8be8-4ae5-9a37-03a71c4be55f" CvElementArea="499, 761, 214, 60" CvTextArea="566, 780, 108, 24" CvTextArgument="Responder" CvType="Button" DesignTimeRectangle="567, 776, 107, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-role='presentation' parentid='avWBGd-14' tag='TABLE' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl class='AeBiU-anl' parentid='sjs_3' type='' tag='SPAN' aaname='Responder' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Responder' /&gt;" Guid="21ccfd99-5685-4c78-9094-ae5fe87fde76" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2839978f80bd0670b5e8ad6b505c4fb1.png" xmlns="">0Gnb24905O0mcfvjtyaWcGg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

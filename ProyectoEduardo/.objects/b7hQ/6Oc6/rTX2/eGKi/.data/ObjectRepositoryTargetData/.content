@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hZNvN17u6kaviwD_Y8MEuA" Reference="wtKbjXfFik-VzsYYfIXDZg/eGKieGSFW0WL0_ckerZ9WA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mail.google.com/mail/u/0" CVScreenId="349cfd05-e805-4023-b3f8-99b14ee39acc" CvType="AnyWordGroup" DesignTimeRectangle="395, 471, 1428, 60" ElementType="TableRow" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='grid' tag='TABLE' /&gt;&lt;webctrl tag='TR' /&gt;" Guid="9e1c2af6-1231-4f2e-98c5-d0245b136f0c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Recibidos (1.129) - ihvamaroyanes@gmail.com - Gmail' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d5d5a9a9-0235-4fe4-ada1-ba7237521039" CvElementArea="420, 487, 28, 27" CvType="CheckBox" DesignTimeRectangle="419, 486, 30, 30" ElementType="CheckBox" FullSelectorArgument="&lt;webctrl aria-role='grid' tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='DIV' /&gt;" Guid="42de579f-99d8-46d3-b419-acb3d5cb601d" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a827c2957de02bbb1a8d99912f701cf4.png" xmlns="">0SUWyQAIOg0ChX3SjXaQuGA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

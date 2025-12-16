@@ -1,0 +1,13 @@
+﻿{
+  "Name": "For Each UI Element",
+  "Type": "Element",
+  "Id": "TlwOuZ5YbEyrNUUkT1kkpQ",
+  "Reference": "MUENbd10rUKHiMOKKaV0hw/TlwOuZ5YbEyrNUUkT1kkpQ",
+  "ParentRef": "MUENbd10rUKHiMOKKaV0hw/IZTEOeZNDEqpZ-Q6umMJeA",
+  "Created": "2025-09-30T07:11:17.5333911Z",
+  "Updated": "2025-09-30T07:11:17.5333911Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

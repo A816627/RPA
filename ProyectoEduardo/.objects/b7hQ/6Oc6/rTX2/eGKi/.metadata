@@ -1,0 +1,13 @@
+﻿{
+  "Name": "no leída, Amazon Prime,…",
+  "Type": "Element",
+  "Id": "eGKieGSFW0WL0_ckerZ9WA",
+  "Reference": "wtKbjXfFik-VzsYYfIXDZg/eGKieGSFW0WL0_ckerZ9WA",
+  "ParentRef": "wtKbjXfFik-VzsYYfIXDZg/rTX2ZQZ7YkSw0fRy-Jasxg",
+  "Created": "2025-10-23T07:49:03.2437635Z",
+  "Updated": "2025-10-23T07:49:03.2437635Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

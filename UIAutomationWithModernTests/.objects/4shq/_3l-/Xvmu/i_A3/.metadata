@@ -1,0 +1,13 @@
+﻿{
+  "Name": "grouping",
+  "Type": "Element",
+  "Id": "i_A32hpbzkC5NxMVAh-NhA",
+  "Reference": "BIX4flyYZEGMB-s5aaylkQ/i_A32hpbzkC5NxMVAh-NhA",
+  "ParentRef": "BIX4flyYZEGMB-s5aaylkQ/XvmuFtSyDUuN7vz1Z2oGaA",
+  "Created": "2025-09-19T10:32:41.2832755Z",
+  "Updated": "2025-09-19T10:32:41.2832755Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

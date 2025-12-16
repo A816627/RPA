@@ -1,0 +1,15 @@
+{
+  "Value": {
+    "InterestCalculation.xaml": [
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "a8887c74-6913-47ee-914c-d3c59d783c7b",
+        "ActivityIdRef": "Assign_1",
+        "ActivityId": "1.3",
+        "ActivityName": "Assign",
+        "IsTransient": false
+      }
+    ]
+  }
+}

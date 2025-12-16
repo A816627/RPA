@@ -1,0 +1,12 @@
+﻿{
+  "Name": "VoteFC - PersonalWorkSpace",
+  "Type": "App",
+  "Id": "GwOXLiDnpUOvg2_jfrt2MQ",
+  "Reference": "X2iYKOVWGk6yWpEp5bK3mw/GwOXLiDnpUOvg2_jfrt2MQ",
+  "Created": "2025-09-24T13:32:33.2008217Z",
+  "Updated": "2025-09-24T13:32:33.2008217Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

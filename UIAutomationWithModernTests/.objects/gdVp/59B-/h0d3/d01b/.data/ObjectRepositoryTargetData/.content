@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FrDlGLD7-UasRVMM5p1rvg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="65ef1e9a-c8f4-4967-b93a-0a131762a950" DesignTimeRectangle="650, 157, 59, 20" ElementType="Text" FullSelectorArgument="&lt;ctrl automationid='transnrlabel' /&gt;" Guid="b9bcfc18-4d58-430f-9dca-e2fdbfdd684e" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="65ef1e9a-c8f4-4967-b93a-0a131762a950" DesignTimeRectangle="534, 157, 110, 20" ElementType="Text" FullSelectorArgument="&lt;ctrl name='Transaction #:' role='text' /&gt;&lt;ctrl name='Transaction #:' role='text' /&gt;" Guid="67020b25-1580-44d4-8930-6247375fe887" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c26a5940448aed4044dfd231bd7451ca.png" xmlns="">0Dil_RR_ark-8hg6VkGPKQg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

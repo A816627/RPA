@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lnz2-phK6kmb-W-Cow_hjQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="523ecbb7-0562-4622-93ea-c0428a8853d9" DesignTimeRectangle="2245, 303, 134, 80" ElementType="Button" FullSelectorArgument="&lt;ctrl name='VoteFC - PersonalWorkSpace' role='document' /&gt;&lt;ctrl name='PersonalWorkSpace base-button base-button Collections Environmen*' role='grouping' /&gt;&lt;ctrl name='Save base-button Share POST base-button https://api.potm.easport*' role='grouping' /&gt;&lt;ctrl name='Send' role='push button' /&gt;" Guid="29616ca0-d7aa-49e6-b494-a714af5d6d9a" ScopeSelectorArgument="&lt;wnd app='postman.exe' cls='Chrome_WidgetWin_1' title='VoteFC - PersonalWorkSpace' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a3c51ed1deb050433eaa2ea2ae72beb3.png" xmlns="">0yyeZ2cVb6UiCH3j83lalcw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

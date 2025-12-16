@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Test_11.txt - Notepad",
+  "Type": "Screen",
+  "Id": "8eurKDy3XkGZaU1V83MoYQ",
+  "Reference": "MUENbd10rUKHiMOKKaV0hw/8eurKDy3XkGZaU1V83MoYQ",
+  "ParentRef": "MUENbd10rUKHiMOKKaV0hw/ZtLANApWm0KK-A95olsWsw",
+  "Created": "2025-09-30T11:08:04.8784752Z",
+  "Updated": "2025-09-30T11:08:04.8784752Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

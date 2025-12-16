@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="HsbZ2Av8XE22b5q__hTYjA" Reference="X2iYKOVWGk6yWpEp5bK3mw/-xS5Bw45REiR1auEQ1LkGQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="523ecbb7-0562-4622-93ea-c0428a8853d9" DesignTimeRectangle="2245, 303, 134, 80" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Send' role='push button' /&gt;" Guid="383e864f-c2c7-42e0-a97e-4959224bcefd" ScopeSelectorArgument="&lt;wnd app='postman.exe' cls='Chrome_WidgetWin_1' title='VoteFC - PersonalWorkSpace' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b3280642f41eca149b187b673148e108.png" xmlns="">0vEM2XlQJ50Cl74YsYvQYDg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

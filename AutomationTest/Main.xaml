@@ -1,0 +1,150 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Reflection</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="640.6666666666666,966.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="554,944" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="True" DisplayName="While" sap:VirtualizedContainerService.HintSize="520,861.3333333333334" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1" MaxIterations="1500">
+        <ui:InterruptibleWhile.Body>
+          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="518,738.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="VoteFC - PersonalWorkSpace" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,678.6666666666666" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" OpenMode="Never" ScopeGuid="e18f4306-3df8-4716-9889-686b4d6f44b8" Version="V2">
+              <uix:NApplicationCard.Body>
+                <ActivityAction x:TypeArguments="x:Object">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,384.5" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:WaitUiElementAppear FoundElement="{x:Null}" WaitVisible="{x:Null}" DisplayName="Find Element 'push button  Send'" sap:VirtualizedContainerService.HintSize="416,139" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_1" WaitActive="True">
+                      <ui:WaitUiElementAppear.Target>
+                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="8d858fb8-35b6-401e-b583-4a837aa8efe9" InformativeScreenshot="c87a0ffdd49e40470788f815459620bc" Selector="&lt;ctrl name='Send' role='push button' /&gt;">
+                          <ui:Target.TimeoutMS>
+                            <InArgument x:TypeArguments="x:Int32" />
+                          </ui:Target.TimeoutMS>
+                          <ui:Target.WaitForReady>
+                            <InArgument x:TypeArguments="ui:WaitForReady" />
+                          </ui:Target.WaitForReady>
+                        </ui:Target>
+                      </ui:WaitUiElementAppear.Target>
+                    </ui:WaitUiElementAppear>
+                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,183.5" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e18f4306-3df8-4716-9889-686b4d6f44b8" Version="V5">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable CVScreenId="523ecbb7-0562-4622-93ea-c0428a8853d9" ContentHash="HsbZ2Av8XE22b5q__hTYjA" DesignTimeRectangle="2245, 303, 134, 80" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Send' role='push button' /&gt;" Guid="383e864f-c2c7-42e0-a97e-4959224bcefd" InformativeScreenshot="b3280642f41eca149b187b673148e108.png" Reference="X2iYKOVWGk6yWpEp5bK3mw/-xS5Bw45REiR1auEQ1LkGQ" ScopeSelectorArgument="&lt;wnd app='postman.exe' cls='Chrome_WidgetWin_1' title='VoteFC - PersonalWorkSpace' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                      </uix:NClick.Target>
+                    </uix:NClick>
+                  </Sequence>
+                </ActivityAction>
+              </uix:NApplicationCard.Body>
+              <uix:NApplicationCard.TargetApp>
+                <uix:TargetApp Area="-13, -13, 2586, 1370" ContentHash="Eh1Q5pAzm0WEzBrSGbp9hg" FilePath="C:\Users\S-1-12-1-3225200840-1177456191-958880648-3797248011\AppData\Local\Postman\app-11.46.2\postman.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAABJ1SURBVHhe7Z0JeFTV+cbNTsKSBLIQ9j0QAhiSgJRirawVqQWtiogEZEvYi6ACbv1TqEX/RWyLFQvWCog+VNqKVariUkBFKFosBduirJVVRPbl6/PLYWDyZSbMytyZue/zvM9A5s695573nnO+853vfPeqq2zYsGHDhg0bNmzYsGHDho3wR3J8bHJGtfiMZrWSmnXNqdn1pqbpNw1sVWfgsLzMYWXtssomF+RMnlFcfwbk3/yN7ziGY/kNv+UcnEuf34aFkBgXk1ivemK9a+vVvBYRZ3VpOOvFPi1f/OjW/I92DS3YdWhE4aFvRhV/c6K0+MTpsk6nz43pfE7GdhZn8je+4xiO5Tc7Swp2cg7OxTk5N9fISUnISYiNSdDlsHEFUSMhtkaHjJQOo9pmjVrUvdmiv93e7m+Idqas0xktbqDIubkG1+KaXJsyUBZdPhtBAC29IDOlYPLVdSe/2i/31b3DOu4NpuCXI9emDJSFMlE2yqjLbcNP1EqMq9W7UWpvWt3uoQW7z4/tfF6LEWpSJsq2sHuzhX0apfahzPo+bHiJ7JSE7MG5GYNpYV+NLPpKV7pVSVlX9stdOahVnUFZyQlZ+r5sXAZU2si2WSPX3dJ23cnS4pO6gsOFGJRrb2m7dkRe5ojM5PhMfZ82FGpXi689pHXGkPduznvvVGmnU7pCw5U8xG/3b/P2Xa0z7kpPik/X9x31SIqLSerfLL3/qptar6LV6AqMFHJvr3+/9evcK/es6yEqgbNl3rWN54XTGO8vude53RrN5d51fUQNYmOuir2xSdqNOFp0BUUL19+av546iIuJidP1E9FIT4pLn15Uf/qXd3f8UldKtHHf3R33URdpSXFpup4iEnm1k/NwrYbSgWM14oJe0qvFkty0arm6viIKvRqm9tp4W/5GXQE2DRkSejZM7anrLewRHxsTj0NnR0nBDn3TNivyiyEFX+BAos50PYYlWDUb1z57HIso+mZtuubB4YUHx3fIHh/2K47Mdad0zJlyZGTREX2TNqsmdTa1Y87UpLjY8PQX8PTeU5BzD2vr+uZsekbqjjoMu56AOX5pfnap3fL9J3U4Oj9rNHWq69myuLl57Zv3Dy/cr2/Gpm/EV0Cd6nq2JIil23Znh236Jmz6x613dtjaNadGV13flkLz1KTma27OW6MLH7Uc06ky9TFekFXSprWSmup6twRSE+NSn+vZ/Dld6KjkmGLzOaW7yIwbRWb0E5ne1/yfv5dd+N4HPtuj2bPUta7/kILFjOlF9abj0tQFji5eaOEzbxd55WmRbR+JHPqvyOF9Ivt3iWxdL/LaIpH/HyEy4ds+9QjU8bSietMstYDUr2laPwwVXdioImJO/LbI8zNF/vu5VImvD4q88bzpERy9hRekrvs2SeurdQgJGJOieUn3Iid0FXn5CZGTx7TcrrFptcjDA0Sm9PCpJ/jgh20/CLk9gL96TtdGc3Thoo604qeniHzzlZbZNT5+R+RnJSJr/yiyZoXIj67z6SGg7kO6ZtCjYWqPqJ/vI9z93xP598daZtcoF3+IyNo/iJw/L3LqhMgz9/lkGDIUdG9Qq7vW5YoAS3RF31YrdKGijmVFIs8+IHLmlJa6MiqIf+7S3ze+KTLp2ktGpBdEg5DsQRjaJnNoJAdwekzG/nV/cpbZNVyJf+a0+Ty019gDPhiEx0cXHy9pnVGi9Qkq6lVPqPf+D9u+rwsTdaT7v7enyPa/V9C6ElyJf/yoyMvzRP61SeTkcZFfjPNpGIBoweZYrVPQMKFD3Ql2SNeFB2DaDVVP+1yJD3gAfj5S5PdzzfCx6AEznOhreEC0GNe+7jitU1DQsEZiQ3bH6kJEJXkA7ust8sUWZ8kvYdsGkZ/cbix9DD5nMGN4fLjI758QOXdWZPFMnx8AuOG2/A0NaiQ20HoFHGXtssvs1u9gJ5EffUdk09sVxXUAT+DsQcbI0/jPJ8Zj+OlaMxN4cqzPQwBEE5aNtV4BBdky3h2Q966+eNTx4sIOn8UiLz1esXt3xifviMwdLfKxekjoAT7bKHL2jMiubWatwAdfgDPRpk61+Dpat4BhQPP0AcdGFx/TF44KIg4tdFwX48K9t5fIxG4ipYUiD3xfZOfWigI7A/FdPQSAoeGP80XGXlP5ml6SCCLS22jdAgLCktifry8aFUR4uvonx4i8tdSM7Z9/KrL+NZFFM0QmXyfy3COmK3cHdw8Bw8T0G/1u/Q6iUVBCyFqnV2u9/a6rt+sLRjTp3pnnzysT2fiGyPGvK4oHPt9sxm8Wgl5fdGlu7woXH4J3zP/pNR4b5tP83x3RCK20fn4DAyOqjD9EYR1/1XMiRw9pKc2iz2sLzdLu01PNJy35D78U+Wq/PvoSPnlXZO4o0+3/dHDAWr6DaERuBa2fX0iJj01Z/r2Wy/XFIpLlglxjunt3/n3EZ/pGz8BwcOKYyLGvTS+BR49W/fYykd3/MsbeiW/M54Hd5himhjxgARbfQbbeBTS1Xev05NakTNMXijgiCD75ZY+aIA5XcIiP527Pv/W3Iqt+a841votxEj16l8gvx5uH4qH+xpbQ1w0w2V0U0GGAzBaRlLHDJWmRWPYEargz5hziM+a7Eh8wtXOs8Zez2BiRsHysD06rdyZakWlF6+gTWG9+6romT+mLRBQRhta5YZXxyrmCs/h07e6AoUcrD1L37innf6fJ/ICEjeH8+fDW/A/1BSKGiE83zXTMHS6O+WNEdn+mv72Eg3vM0BBi8SGaoZ3W02sUZFYviNh4P4T61cSqW7Sz+LuqEH/vf0TmTzLHESAS4ocAzdBO6+k1StpklERctC/ijLtGZMG9Igf3aikvwdnar0r87ZtF5paKLPuZyJYPRKaF/gHADsB203p6jVldGszSJw9rIsz4b4k8/38mOtcdHOI/USqyc5v+9hL+sU5kzlAz/8d4fOcl4y7W1w0BZ17TYKbW0yswl3ypT8uX9InDloiPx47o3WNHtJSXUEF8Nz5+fPgYjdgPby42HkA8hQwBfqzqBZKLe7VY7Fc6OowI0pboE4cly+f43URWPGkicNyhgvj/1N8aIDaOHjx5778icu7CSiBrAz7G9gWDhI77tTrYuGZSY5wK+sRhR8RnwQYnjbs5Pqgw5rvp9onkobt/dIhx6zrAcIKf3yKtH6IdGmpdPUZxVvXiA8MLD+gThxUd4r/xu6oXajwR/8gBYzvg9yeWzxkMA9gW+vohJNqhodbVY5DE8OiooqP6xGFD5vjeiF/u5HFj7e/baRZ9fjWpsheQoFAcSQFc1QsE0Q4Nta4eY1BuxqCwzdbtcO2uXuaZ+OW+fTf+gB1bzOLQbx8SOfxlxe9Y+St3/lhLfIh2d7Sqc4fW1WOMaZc9xtX7dSxPxCBYk3h9d6FawCE+izW6VTvwzw9N8ObyuZVnDtgTLzwakGieYPDsmE5nR+VnjdK6egwyfOmTWp6M+ff1EVn3iofiTzBePA2meSzdYuwxhJw+qb4/J/LmEjOzCLHTpyqSZErr6jHY869PaGmWC9HJTOGOHq4omDMudvu0fBfiE6j53nIzxy+f5rlYINrwFzPEWFh8OK2w3jStq8d4pHODR/QJLUu6/fv7iKx82hhzxNm7eggut55Pt/7n35jdu87TPGcwLDz4A0uO+5oPFtd/UOvqMR7u1OBhfUJL0nnMByzuMCcnUNP5Ibjcki5jPCHe7NhhXd8VmCLiALLQfL8qPtSp/kNaV48RFkOAO4OP6Ryxdy/8VOTUcdOyqxIf6/7ZB41N4G4q+OUOM7yEQct3EA21rh7D8kagO/EdwLijq8dSf3GOEd/Vqh57+56aLPKb+03cniuwaogPwOJjviYaal09hqWngQ5rHyPNGadPGY8dS7TvrzTCcjybOViq1eA4vH/0FF+7iP4FzPVZOg4z8dEODbWuHsPSjiBW9YjfI9p273ZjlWO8LZwuMusOY6ET08+GS5ZrHY4cHg4HNq8xc3x+h33gCkcOmp27+vphQLRDQ62rx7C0K5htWYzXCEj0Latw5QGYReaT1oqhhkGHtU8SBly5ZPMgZRvbtbH0//qymfa5AuJzvEUdPZej365gyy8GXYy2vTD/198zE6B3AIiMzx4L/se3XpjmsUNHbdt2gJ6ivOUjvotzhwH9XgwK2+VgHgji8lif3/xXs2WL7p8HYtYg02OQ1YsNHa7AmM+evzAWH/q9HEwwQdhFBJd3/8XG6KO1E/S5+CfGXiB8i8jdL/5hZgQvPiZy4mhF8bH2F9xX+bxhSL8DQggJY5uRPrFlSctH9JULTCJG3Lw4d866cOUy13+izARysq0L7NsRllM9d1zau8XSanGx1bSuXiFsgkJp9Rh8rub57lD+EJSKLJ0t8tkGE88XIeJDtNN6eg22GFl+W5hDfFcevsuBh4AkTlN7VD5vGDNgYeGFmdULLb0xxB/xAQs7P74lbHz7njJgG0MykxMyLZsM2h/xiRIie9cDN0VUt+9gwLaGsTn0199t+mt9gZDTH/HxHr7ylMjk74bVwo43DNjmUGA5O8Af8RnzSc484VsR2fJhwMZ/B0g2YJnXvvoqPl3++tdNbj53nsMIIQ6g3PQAvojaMlvEfBWfbB/k5b3n+ojt8p2JVgFNEQNCniTKF/GJ5ft0jfkdu4EjtMt3JpHAQckYGtI0cb6If2CPafUEjETYFK8qolGb9OQ2Wj+/EbJEkd6KT+gX4dxzSi78PvJbvTODligSXPFUsd6KT/ZOVv3YDhZFrd7BoKaKBawsvTugzZVJFu2N+AR0suRLzl5+F2Wt3sGgJ4sGY9tlj8XQ0BcPKD0Vn63aBIQS8kVWjiiw8N0RA51U/lqvgIMAg023t9ukCxAweiI+27QI9GDpltCwKOzuNXmJBy/z0HoFBUF7ZczlxD97WmTrRyZ+n4CPcuGjs7t3JlqgidYpaOAFRUF5aRQhW67EJ56PN2ywbk8o+MU4QBfniEKuvaXt2pyUhBytU1AR0NfGISa7bInU1SBub8UvLuTes4XX5LVxAUsL6w0C9uLI8m5/lMjyn5vuX+/Jo0dwtHr9W5uhe3Ek4NWxfgWLOMZ84vbp5kni9PjdFR8Cki/NvjOqLXx3DOmrY4FfL492ZfCxYsdD8JjTQ8CDQWImP16pFqkM+cujAa8w9zqXIOM43b4rg4+XKP55YcWHYPULZjFHnyeKSZ2H/PXxDvRrmtbP46GAls/mDHdJGAGt/i+/M+nYeGvH398z7l3bACwndU2dax1CBkKPphXVm+ZRUmlEJKUaU7o/zTcuXNKxsIsHocm/R3pWYvTZ0s1GT1K5sNFTnysKSR1T1wEL9woU0pLi0tiIoAvskjwEjOm8c49P3Lh49GjlhGezhMsLm5j6cbw9A7jIpb2bL2UGpuvfEmhbO7mt725ixytWFCsdF73ceFv+xoC+CygY6NUotVdYbii1OKnTng1Te+r6tiQGtqwz0NLbysOM+4cX7h/Yqs5AXc+WBQZKaX526ZGRRUf0zdj0jtQhdRkbc1WsrmdLg7AkslQSpaJvyqZnpO6ow6CFeAUbSXGxSVM75ky1ewLvSZ2R4cuvN35YATy949rXHXdoROEhfZM2XfPg8MKDY9tnjw3blq+Bv3pwbsZgy+wusjCpI1K8W87REwj0aFirh2V3GluA1E3YTPV8BZsWSDsTlJCyMCXu3SW9WizJTQvgfj4rIz0pPn16Uf3pHi8gRTCpA3z7lnXvBguMcX2bpPX1eik5gkgShxsap90QkeO9p2hWK6nZvG6N5x0eUXRYV1Ckknud263xXMus54caibExiWxpeusHbd6KZNuAe1vdv81q7jUxLiZR10PUIys5IWtih7oTN9/RfvP5sZ3P6woMV3Iv3NOkq+tO4h71fdtQaJ6a1HxGcf0ZWwa132LZdPUekLJzD9wL96Tv08Zl0CK1Wgt84RiKlk1b74KUlTJT9pZp1Vrq+7LhJXKqJ+SQ935ZnxbL9gztuMeKwwNlomyUkbJSZn0fNvwEeW8KMlMKaFmv9st9de+wjntDaTRybcpAWSgTZQt4bh4brlEjIbZGh4yUDiPyskY8c32zZwiXInDCo8BUH8m5uQbXWnB90wXD87KGt6+T0r5mQlxNXT4bVxCsmmUmx2fycgT2LM7u0nA27mZ86ztLCnayEsnaOnsZEdGVYcnf+I5jOJbf7BpasItzcC7OWdIms6Qoq3oR1wr5hgwbVYOumFSpOJq65tTsytybsKpheZnDytpllU0uyJmMdQ75N3/jO47hWH7DbzmH3a3bsGHDhg0bNmzYsGHDho0Iwf8ABEk+76MfhCYAAAAASUVORK5CYII=" InformativeScreenshot="fecaf814c1495511832cf3937171e21d.png" Reference="X2iYKOVWGk6yWpEp5bK3mw/3m8YVVHRRUuh0oJSVcNG1w" Selector="&lt;wnd app='postman.exe' cls='Chrome_WidgetWin_1' title='VoteFC - PersonalWorkSpace' /&gt;" Version="V2" />
+              </uix:NApplicationCard.TargetApp>
+            </uix:NApplicationCard>
+          </Sequence>
+        </ui:InterruptibleWhile.Body>
+      </ui:InterruptibleWhile>
+    </Sequence>
+  </Sequence>
+</Activity>

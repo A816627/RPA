@@ -1,0 +1,12 @@
+﻿{
+  "Name": "explorer.exe",
+  "Type": "Screen",
+  "Id": "MME3Ykeu4Ei5CQr86qkcjA",
+  "Reference": "Mp-3s6gt6Ey2yP0FmXuHLA/MME3Ykeu4Ei5CQr86qkcjA",
+  "ParentRef": "Mp-3s6gt6Ey2yP0FmXuHLA/KowkUOgcWE-QYkGLwtxmqw",
+  "Created": "2025-08-05T11:02:43.1202385Z",
+  "Updated": "2025-08-05T11:02:43.1202385Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

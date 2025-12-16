@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_XP1iSzqGEyPf9JnojTPsA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="c55a57ba-07c4-494f-8e69-726bc9c0d077" CvTextArea="88, 96, 208, 22" CvTextArgument="Do you want to replace it?" CvType="Text" DesignTimeRectangle="88, 96, 208, 22" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="ae9ff990-836a-4e2c-abee-8252bd062498" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title='Confirm Save As' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1e266ae27487673df78e2f0bd6cc4a3e.png" xmlns="">046ZjAuTVJUumD0iYkgBoqA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

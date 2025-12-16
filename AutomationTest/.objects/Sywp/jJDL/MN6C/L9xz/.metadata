@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Date Picker 2 (ddmmyy…(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "L9xzSTQM3ECuvpQ4sS3wng",
+  "Reference": "X2iYKOVWGk6yWpEp5bK3mw/L9xzSTQM3ECuvpQ4sS3wng",
+  "ParentRef": "X2iYKOVWGk6yWpEp5bK3mw/MN6CoA9bZE-tUbLKHdkvgA",
+  "Created": "2025-09-30T09:38:29.9076459Z",
+  "Updated": "2025-09-30T09:38:29.9076459Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

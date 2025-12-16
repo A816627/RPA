@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0QvBXtHPNE-mjpECeNV9kA" Reference="MUENbd10rUKHiMOKKaV0hw/KvZtOM6t90C5acci5bObkA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/employees" CVScreenId="483c02f4-f191-43a4-a569-0a48f7b118ba" DesignTimeRectangle="795, 854, 49, 45" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='I' type='' class='far fa-address-card card' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="0d173f06-d4cb-4d64-9b5e-63be2bd2d552" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Employees' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="483c02f4-f191-43a4-a569-0a48f7b118ba" DesignTimeRectangle="869, 854, 198, 45" ElementType="Text" FullSelectorArgument="[string.Format(&quot;&lt;webctrl class='name' tag='DIV' aaname='{0}' /&gt;&quot;, employeeMan)]" Guid="745407db-f396-488b-94f7-c896b8f79d67" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="135d0c64c3df0ee4d4e66b6c60707ed9.png" xmlns="">0smQNuY0tY0mBLuBWmIWH1A</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="Carl C Carney" Name="employeeMan" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

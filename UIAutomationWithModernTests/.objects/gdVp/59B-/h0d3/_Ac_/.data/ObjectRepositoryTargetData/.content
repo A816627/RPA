@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mkLSfqPztEOO8fvP5qX47g" Reference="BIX4flyYZEGMB-s5aaylkQ/_Ac_klgqPkWoti9PmB_WAg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="344aff10-18f1-425b-9db5-d53587041c4d" DesignTimeRectangle="550, 682, 100, 39" ElementType="Button" FullSelectorArgument="&lt;ctrl name='Accept' role='push button' /&gt;" Guid="9b7aa17e-bf30-4a36-beb2-a196637e2e9b" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="344aff10-18f1-425b-9db5-d53587041c4d" DesignTimeRectangle="577, 693, 46, 17" ElementType="Text" FullSelectorArgument="&lt;ctrl name='Accept' role='push button' /&gt;&lt;ctrl name='Accept' role='text' /&gt;" Guid="0efede4a-1aef-48b5-adc2-ae82fce192d1" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b593530cf961633c32c052925fd87dfb.png" xmlns="">0g7Rlpc7K9USQu_lFyqOA1w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

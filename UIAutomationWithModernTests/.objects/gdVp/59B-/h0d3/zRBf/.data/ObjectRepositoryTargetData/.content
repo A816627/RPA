@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jN_V95e0FE6abFDqW6nPXA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="d65a88c7-3ba7-44ad-8802-b0cc68edcd1a" DesignTimeRectangle="415, 259, 150, 29" ElementType="InputBox" FullSelectorArgument="&lt;ctrl automationid='onustb' /&gt;" Guid="4512c306-82b3-4207-a1c7-0b5fb8863a0c" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d65a88c7-3ba7-44ad-8802-b0cc68edcd1a" DesignTimeRectangle="285, 262, 104, 20" ElementType="Text" FullSelectorArgument="&lt;ctrl name='On Us Check' role='text' /&gt;&lt;ctrl name='On Us Check' role='text' /&gt;" Guid="5a04e940-ce04-4015-9358-997e63a6a9bf" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4c1590ba2f19f2c3512e1c000d0fa7b8.png" xmlns="">0LbxqEKbpcUKlbOYYBaW2Ww</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

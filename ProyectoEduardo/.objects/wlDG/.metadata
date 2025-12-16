@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Automation Challenge - OCR",
+  "Type": "App",
+  "Id": "wlDGdTE7pkiXTm_Nj7Wz-w",
+  "Reference": "wtKbjXfFik-VzsYYfIXDZg/wlDGdTE7pkiXTm_Nj7Wz-w",
+  "Created": "2025-10-22T10:34:53.9079849Z",
+  "Updated": "2025-10-22T10:34:53.9079849Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

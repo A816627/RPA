@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Lorem ipsum dolor sit a…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "SJDUgTwfPEyoc267gb2VvQ",
+  "Reference": "MUENbd10rUKHiMOKKaV0hw/SJDUgTwfPEyoc267gb2VvQ",
+  "ParentRef": "MUENbd10rUKHiMOKKaV0hw/8eurKDy3XkGZaU1V83MoYQ",
+  "Created": "2025-09-30T11:11:51.4380848Z",
+  "Updated": "2025-09-30T11:11:51.4380848Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,205 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="872.8,1336.8" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="70">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>System.Activities.DynamicUpdate</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="76">
+      <AssemblyReference>Microsoft.Bcl.AsyncInterfaces</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="This Process does the following:&#xA;1. Check the state of the DoubleUI application.&#xA;2. If it’s in the Withdrawal state It enters the value for Check#1 field.&#xA;3. If it is not in the withdrawal state, it change the state of the application to Withdrawal state and then enters the value for Check#1 field.&#xA;4. Checks wether Withdrwal details notepad file is open or not accordingly, it acknolwdge that correct file is open/not open.&#xA;" DisplayName="Check Application State" sap:VirtualizedContainerService.HintSize="1060.8,1961.6" sap2010:WorkflowViewState.IdRef="Sequence_8">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard sap2010:Annotation.AnnotationText="Checks wether Double UI application is in Withdrawal State.&#xA;1. Check the state of the DoubleUI application.&#xA;2. If it’s in the Withdrawal state It enters the value for Check#1, Check#2 filed and Click Accept.&#xA;3. If it is not in the withdrawal state, it change the state of the application to Withdrawal state and enters the value for Check#1  and Check#2 filed and click Accept." AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Application: DoubleUI" sap:VirtualizedContainerService.HintSize="1060.8,1832" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" OpenMode="Never" ScopeGuid="61c0cafe-2c7c-4538-b7a7-0a6fa55f2105" Version="V1">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence sap:VirtualizedContainerService.HintSize="1027.2,1440" sap2010:WorkflowViewState.IdRef="Sequence_20">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:RetryScope DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="993.6,1380" sap2010:WorkflowViewState.IdRef="RetryScope_1">
+              <ui:RetryScope.ActivityBody>
+                <ActivityAction>
+                  <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="952,89.6" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </Sequence>
+                </ActivityAction>
+              </ui:RetryScope.ActivityBody>
+              <ui:RetryScope.Condition>
+                <ActivityFunc x:TypeArguments="x:Boolean">
+                  <uix:NCheckState DisplayName="Check App State 'Withdrawal transaction'" sap:VirtualizedContainerService.HintSize="952,1105.6" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="61c0cafe-2c7c-4538-b7a7-0a6fa55f2105" Version="V3">
+                    <uix:NCheckState.IfExists>
+                      <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="449.6,887.2" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,142.4" sap2010:WorkflowViewState.IdRef="LogMessage_3" Message="[&quot;Into WithDraw&quot;]" />
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Check #1' field" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="416,250.4" sap2010:WorkflowViewState.IdRef="NTypeInto_12" ScopeIdentifier="61c0cafe-2c7c-4538-b7a7-0a6fa55f2105" Text="200" Version="V1">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="415, 211, 150, 28" DesignTimeScaleFactor="1.25" ElementType="InputBox" FriendlyName="'editable text check1'" FullSelectorArgument="&lt;ctrl automationid='check1' /&gt;" FuzzySelectorArgument="&lt;ctrl automationid='check1' role='editable text' /&gt;" Guid="1b2ce563-9d96-4562-89d2-f257bedd1969" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJoAAAAgCAYAAADqrmEEAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAACbSURBVHhe7dshDsJQFEVB9r8VgmJXQL4ssqQGA9Twe9RMct2Tx77TGGM1O3pCs2Tv0M6Xq9n0fQ3tdn+sy/I0+3tbSz9D2w5ghq0loXE4oZEQGgmhkRAaCaGREBoJoZEQGgmhkRAaCaGREBoJoZEQGgmhkRAaCaGREBoJoZEQGgmhkRAaid3QPBDbrO0+EJvN3kdoZkdOaBZsrC+L9rYX622FywAAAABJRU5ErkJggg==" InformativeScreenshot="82a3d4098c67d89124a9294ec334402d.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector, FuzzySelector, Image" Version="V1" Visibility="Interactive">
+                              <uix:TargetAnchorable.Anchors>
+                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                  <uix:Target DesignTimeRectangle="299, 207, 86, 32" ElementType="Text" FriendlyName="'Check #1'" FullSelectorArgument="&lt;ctrl name='Check #1' role='text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Check #1' role='text' automationid='' check:text='Check #1' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFoAAAAkCAYAAAAJgC2zAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAVPSURBVGhD7Zf/TxtlHMcvhzcoGYVkbRZIIRNm6BLYphDQkIxKZEZmm8zKFmIy4sx+2EDmMi1SQ00mrDP+IEKYWhK6dlmsohIsbg423MYgZsSNrxJMGfJtrA3lX3j7XHsH13KVYnKXLLkfXgnP0889x72e5/k8n4daW1uDgvQoomVCES0TimiZUETLhCJaJhTRMqGIlglFtEwoomVCES0T2xO9Oof7nfUwFemQxlCgKBoqbS5eP+vEPV9gI255AA16CmqTE5PC5yVjFk4T+X8yrRgQ/X0rHsP9NgOdpR+BUHsB3jMZ0FR3wbcpNoj5W1bk7zLBORn9W2ziFr06exOfFCSBondin+lDtLg88FxzoOlkCdKJdFpzFJ2jnOxnTfRSPyx702B2T4fbTx/AXqzCodaRqNhVzPY1w6Ah71JLIdo/CodRDSrxAD6+7uNmnSeIxeEv8ZqaQmKhHUMB0veMiQ7OOHCEzoHtDtf3zw84od6NGu/Seszq/J/4yVYeWlQUJZHoxRtnkUUx2N80GCWZZwXDTSXQ6qvIqiZtXrTxMn777iOU7iE7gU0z6UU45RjCvPBZNh053kWhlo2hkJCaTVLRFQzNC2IIwcU/4Kw14IU0hhvrJVQ292KanVgR0cH5W7CRHUhrjPhqaD5irGgWvGeQoalGly/cfnK3EXkpFegY42OWMdCgJ+9NgLb8c3S3mqQQHc5XlOoQWkfEfheBE03v2IFEbSlqW1zwXP0CJ/Rs6snEB9e5lRKYgvuddDAJWpTWtsDluQbHhWPQJ5HdccCKPk42K82aTwTzcSRlXTimRxKViBdtt7EULdo/BqdZA3pnIRr7YkiedcLErswtyLQOkPhl/N5ciVPf3oOPTOysUwrRwRk4jpCX6izoD62eOOBEU8kGMjkbh2RgvB2HydbjD53QTqF1ON0dmY78j9pQxiSj7PJD0g5gvP0wGBJX84tAWnAO3prnkZp3Ht45gWgi+UoVmTyS5qyxJLOsPMRNDzlnPJ2oK6Cw6y07+Zttu/CZUYvkV87DQdo/3/9707PSiOalbSf/cc+kVHRgTKQ/nLuX0G/ZCyrFgAYn+4EC3BdxNIOPC1cEdLYVt2NONCdadxqXrPlgnsvBuV//O12sEzoINaju8oXbMQ/CDaQRvf4R21/Rmw7DiH5uXJHtykPn2HDnyV005omMFUH0WHxKEYuN5OkDO4oFaXHTwSiCRKK5g2CLHL3grcW+rBLU/fjX9kRvtVNijRUBN1ZCOo47B9Fdk0UqpELYhwS1fTTbytGRz0okOo6qI5Qvyccx+9E0SD4uLtHxHrKxU8djdyVSMt5A+0jkpAWm3DhOat1kQytGYu3CUI6OzMcejxsXj2ZAVfA+vuHSmHw5msX/CG1l5NQXraP9mOquQz5DQ2N2hcXGJXpjAvWWGxEln3/UAWOaCrnnvJiLdRhytX14AqJ3hx+jDiPUlBrGjtEYJSkhMI42A4OD9mGuL/qGKI50ogn+CQ/eyyayhTfDqy2of5MtsyLLsXhF82VYqD59tZ6sKlLeNZ1ESTpZwYKb5np5l5gD46cOciP9GvXlpLKgNTC7JkmMSBpaGYb9ZXYcM1yxhIQuJjpY+rkUE31DjIGkolmCy2PouVSF4j3akFxWUGpWEbk49GBiRRAbr2gW/xR6yZj8hYVWaZFb0YieiZWN5wiRFxby3uwK2HqnuZUnnu+XBxpDO2139feYEfTzhC4maWa4p8PtwHgbDMxB2Ic3xwqRXLTC/0cRLROKaJlQRMuEIlomFNEyoYiWCUW0TCiiZUIRLROKaJlQRMvCGv4Fz+n9B1r0ejkAAAAASUVORK5CYII=" SearchSteps="Selector, FuzzySelector, Image" />
+                                </scg:List>
+                              </uix:TargetAnchorable.Anchors>
+                            </uix:TargetAnchorable>
+                          </uix:NTypeInto.Target>
+                        </uix:NTypeInto>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Check #2' field" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="416,250.4" sap2010:WorkflowViewState.IdRef="NTypeInto_13" ScopeIdentifier="61c0cafe-2c7c-4538-b7a7-0a6fa55f2105" Text="300" Version="V1">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="415, 259, 150, 29" DesignTimeScaleFactor="1.25" ElementType="InputBox" FriendlyName="'editable text check2'" FullSelectorArgument="&lt;ctrl automationid='check2' /&gt;" FuzzySelectorArgument="&lt;ctrl automationid='check2' role='editable text' /&gt;" Guid="700495fe-b2ab-431b-bd38-71b830cb1700" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAJoAAAAhCAYAAAAh8rKhAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAACeSURBVHhe7dshDsJQFEVB9r8VgmJXQL4ssqQGA9Twe9RMct2Tx77TGGM1O3pCs2Tv0M6Xq9n0fQ3tdn+sy/I0+3tbSz9D2w5ghq0loXE4oZEQGgmhkRAaCaGREBoJoZEQGgmhkRAaCaGREBoJoZEQGgmhkRAaCaGREBoJoZEQGgmhkRAaCaGR2A3Np7rN2u6nutnsfYRmduSEZsHG+gLFuRj4y9mkngAAAABJRU5ErkJggg==" InformativeScreenshot="0330d36a53e43080319f688fcf711a20.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector, FuzzySelector, Image" Version="V1" Visibility="Interactive">
+                              <uix:TargetAnchorable.Anchors>
+                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                  <uix:Target DesignTimeRectangle="299, 256, 86, 32" ElementType="Text" FriendlyName="'Check #2'" FullSelectorArgument="&lt;ctrl name='Check #2' role='text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Check #2' role='text' automationid='' check:text='Check #2' /&gt;" ImageBase64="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" SearchSteps="Selector, FuzzySelector, Image" />
+                                </scg:List>
+                              </uix:TargetAnchorable.Anchors>
+                            </uix:TargetAnchorable>
+                          </uix:NTypeInto.Target>
+                        </uix:NTypeInto>
+                        <uix:NClick ClickType="Single" DisplayName="Click 'Accept'" sap:VirtualizedContainerService.HintSize="416,182.4" sap2010:WorkflowViewState.IdRef="NClick_11" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="61c0cafe-2c7c-4538-b7a7-0a6fa55f2105" Version="V3">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="550, 682, 100, 39" DesignTimeScaleFactor="1.25" ElementType="Button" FriendlyName="'Accept'" FullSelectorArgument="&lt;ctrl name='Accept' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Accept' role='push button' automationid='' check:text='Accept' /&gt;" Guid="b28094b8-b10d-4217-b9cc-26aeaad05106" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAGgAAAArCAYAAACU0M1jAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAH9SURBVHhe7ZvRbcIwEIatsBCIbXhgBjZAFYOgljFATMAEEFbICtfYsZOL46StWupfyv/wSYDvSHWf7+w+YKqqEoILBYHTCtrtdgSIpKDb7Sb3+51kxDoYFWQDns8nyYh1QEHAUBA4FAQOBYFDQeBQEDgUBA4FgUNB4FAQOHiCyrPsl0aMWcj2lFjPTXmR949reu0FwAkqz3tZFitZ1ZKK9UGuiZhsuM1TyPowW0GlnPdLJ+Zy3Igp1nK4puIyMXtBj6NsjC+Aft2LayQaY8egJYpxeWGtZrGVk8p/WPEjuW6tjn/T3x/y29Hb8F/dDSXIFajtmq6bukJ4Oaqz3EgM55WXs9iefPxDjptQTJ+rhUWbIMjrnqnz6/fz7qCmGF1xo+Lbz74oUOgA3TEtLnd48dA5/Q3icRJ93qwF6UKEz/xYaaWlYlpSHafw3dWOLo0WFAvWUuYrKD5XIkLRfiFo0I0JKGiMuFMUTWG/V6DJEefkTheXI26E5n+fkSu1lzd60OuiJSR00nxu7zn9S4CLrTu268LokpA4J18NgKC4CEP6Ozseh9GOjs+aXkcNR6l+bpCpr9nx3xUkjnbqHwPRQSh03ZZezwEFKSgIHAoiP4aCwKEgcCgIHAoCh4LAoSBwKAgcCgKHgsCZFMTfqOZn8jeqBIeBIIIJBUFTySe1ekHw7c37FgAAAABJRU5ErkJggg==" InformativeScreenshot="7c1cef6f06c22c56497e9d02d0eb44ad.png" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector, FuzzySelector, Image" Version="V1" Visibility="Interactive">
+                              <uix:TargetAnchorable.Anchors>
+                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                  <uix:Target DesignTimeRectangle="577, 693, 46, 17" ElementType="Text" FriendlyName="'Accept'" FullSelectorArgument="&lt;ctrl name='Accept' role='push button' /&gt;&lt;ctrl name='Accept' role='text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Accept' role='push button' /&gt;&lt;ctrl name='Accept' role='text' automationid='' check:text='Accept' /&gt;" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADIAAAAVCAYAAAAElr0/AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAF4SURBVFhH7ZXtjYMwDIYjWIiKbfjBKujEIOiOMahYBJjFR4KdOCZpUVEFQvx4pTaxnTz+CGqaJriCbpCz6eIgYwdVpkCpFMo2sH+0xif8/vXeWhBk7CrIkgc8Zpgkr6EP2Bwmk+QE8votyAhdlRmAZ1OASnKoe2lzoDaDDA0UCg35b89ugVVKt5+WsDF+tDcrLaFl/oNOUMTX7M32Pzw++duWX8S7ZQViAtkquOq49kIIVinTijRPCJGWLdoP0BR0KPpyMJEsgnRncv/5/7aKLE7uEuKSei0SiEQZ5RWwMr7rB4T7+IlEGVj02wTCHWgNy2nhQjZWoQoyYbVsy3BxEJkIfvn3ILLvhSj4DpBVdQPaDyIzz7Rc4HUg0svWMkmI+2rtbq3l2xF5ahEyOrA8eOCyDg59vXP8YTa2cwe4qophD8yxFoJI47X8TMk2FBmSs+BVaN3C/FyC5s+vvBfB8rj+sJ9Arnrh/ZhukG/pMiCf6gY5lyb4B0LmRifrv/mXAAAAAElFTkSuQmCC" SearchSteps="Selector, FuzzySelector, Image" />
+                                </scg:List>
+                              </uix:TargetAnchorable.Anchors>
+                            </uix:TargetAnchorable>
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                      </Sequence>
+                    </uix:NCheckState.IfExists>
+                    <uix:NCheckState.IfNotExists>
+                      <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="449.6,528.8" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,142.4" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[&quot;Not in WithDraw&quot;]" />
+                        <uix:NClick ClickType="Single" DisplayName="Click 'Withdrawal'" sap:VirtualizedContainerService.HintSize="416,189.6" sap2010:WorkflowViewState.IdRef="NClick_12" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="61c0cafe-2c7c-4538-b7a7-0a6fa55f2105" Version="V3">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable DesignTimeRectangle="41, 157, 99, 19" DesignTimeScaleFactor="1.25" ElementType="RadioButton" FriendlyName="'Withdrawal'" FullSelectorArgument="&lt;ctrl automationid='Withdrawalradiobutton' /&gt;" FuzzySelectorArgument="&lt;ctrl automationid='Withdrawalradiobutton' role='radio button' check:fulltext='Withdrawal' /&gt;" Guid="9c43d555-f964-4714-9358-2af6fda51338" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAGcAAAAXCAYAAAAWY1E4AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAPHSURBVGhD7Vi9SitBFN4qVR7DJo1VniGFRQqbPIJgpcQQ/0B0jUZExZSGi2IQBC1E1AUtbGwsglhYiNgbfQTFczmzOzsz58yuuyL3LrgDH+LszJmZ75vzM3Gurq4gRzbh0I4c2UEuToaRi5NhxIpzeHgInU4HlpeXYWZmBpaWlmB7ext6vR4bm+PnYRXH8zzY2NiAer0OBwcHcHNzA09PT3B7ewtHR0fQbDah3W7D+fk5m5vj58DEQWHm5+eF17y8vICtvb6+CpGmp6fh9PSUGWU4c6HiFKG2ZesvQLlBPFEbf+ZWwLHNDeFBd2wICuUG9Ni3GHhdGBuKs/sPIfbCeWDioMdg6Pr4+KCaGO3z8xP29/dhZWWFL8ZwBm7FgWJty+j3umMw5DiMWNFfrMEWsxMIVyhDoyf7fok46C2u60Z6DG3oQa1WC3Z3d/mCBmwEBn2lEhHCNlbDbxUHkz/mmDTt8vIS1tbW+IIEwht0UiU5bRry0MvURvV5fohzFISoSpw/2ncmllhPzi1AebJliCPXmWyZ3iy9W9qV3s+9248O+rrGGGN9uXd9b1+Ig1VZv9+n/Me2+/t7mJ2dNYxaQW9q6AGmGDQ/MVEjPEcnjuWygBgVVuUcsg4T1YPu+Ki5tpxDzyPJ10jHy6REHofRkHwS5pOIg+Xy8/Mz5T+2DQYDmJiYMIzaYW5I37h5CPNGJhYnJjQKj6M5jJDri/NVmNMvknkenF8arsJIaJNcOgL9zInEwXfM3d0d5T+24XicRxe3QZFkCV1aiNILh6TisBsf9tm+R4hj2JXwRVDhVO1bEYxrlKDc2Av+9nz7JdMeDcupxNnc3ISLiwvKf2zD8TjPPFAEJLF7tpCA//Pbxkj7pji0Ukwkjghjeji0hGB5nkAIKdieEQECgSNCXiJx8OWP1RdWYUna29sbrK6uws7OjnnwKASbGK6OWJNpsVolxFtISy1ORFj7KrdRAsN90lzmFzUjchzaLdag7VbMHBhnO4k4CCQbH5jv7+9UC6Ph95OTE1hYWBAVG7Vjh0reNMxIl6f9jDRCKhXC2kcLhDBUxYtD+/w96nbUeUzvMm0z8gOPTC0O/iSDL//j4+NID0KPQWGmpqbEX2ojDn7i5RvhIUQbb/EUVY4mEEez78f7ItTWE4Q1fS2xt7Y97FouC/VUf5wqo9GzUouDwJ9ksKyem5sTXvHw8CCqssfHR7i+vobFxUXhMWmFyZEOVnEk8OWPD0x8x2C5jKU2/uCJOSZ5KMvxXcSKk+P/Ihcnw8jFyTBycTKMv/+3yQPJlywlAAAAAElFTkSuQmCC" InformativeScreenshot="e9078c7bfb4577e1b212dd6527cf6375.png" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector" Version="V1" Visibility="Interactive" />
+                          </uix:NClick.Target>
+                        </uix:NClick>
+                        <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,135.2" sap2010:WorkflowViewState.IdRef="LogMessage_2" Message="[&quot;click to WithDraw&quot;]" />
+                      </Sequence>
+                    </uix:NCheckState.IfNotExists>
+                    <uix:NCheckState.Target>
+                      <uix:TargetAnchorable DesignTimeRectangle="403, 118, 192, 20" DesignTimeScaleFactor="1.25" ElementType="Text" FriendlyName="'Withdrawal transaction'" FullSelectorArgument="&lt;ctrl name='Withdrawal transaction' role='text' /&gt;&lt;ctrl name='Withdrawal transaction' role='text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Withdrawal transaction' role='text' /&gt;&lt;ctrl name='Withdrawal transaction' role='text' automationid='' check:text='Withdrawal transaction' /&gt;" Guid="e8a9c816-5e8e-423a-9f33-dcbec5d4a1f8" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAMQAAAAYCAYAAAClWlI/AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAARqSURBVHhe7Vk7duMwDNQJcoP0PkDuoUO43wO43Db11uq22yu4Spc2rcu0uQL3WR9yOBhQTF6SzdugmEIUCILADEjZw8vLSwoEAgsGHggEvjNCEIEAIAQRCABCEIEAYBHE05TGmyENw5AOp3N6RqPzKd0Oy7vhcErnZ3RwTqfb9d04pT+nW2n3NI3pphor88x6vYCYx+li339BnJ38KMy245Qu4t1/jZlvY5ou29hTmsabzLGPzsd6QtTExkVzEWcc0un8XBwQKVXB1VgIoiWIzyXAV8LcOGee/XNBwKIOcTcggcsGSCgATYIQRAjCQgvic5G/IWQwmXSHdHdni8QFrp+tmMr8WhCPeW2P4ECSzf8jC6ImUr6+gb/6tKO1HIF5oue94/wqTiC+mcMFUT5MjsY0/YFr7FYPNVddXTcfF6qPiUnVTxG1145qiLGrdzmmVoOwa5sGm6/81/o90jo2zvJRDd8KGyFyAg+n9PsXC8YG+hZBaCD59myFICos8SoxePNLUmufZZxOOEXGDbvXR4DjRzWNDXPszjxeqwjCQbZt5RxJ9A52TPrWOxQEftsyML8tuxm1KOBXJr7GUCBwWixkLfamA++SABME5Bcf91jE0rnrBDOha9v6pJNCWxONDUASw3TjxV/eIxRMnSw6FwxNgIrM1Cl719c+MG+rbdVVO2rjENDwwonFNODdbwioi7N2bl7Oj0LYIJErIAhemAlPghFJUwVXY4qMOgZ4ZhKZxDdsCaZTOkS33WUplCRCBnfDdn4sOAccs/+9tre+64NrWe3bXis0bJeXvNns51zXcXQLguOFOEyODU9wfTte/Q9RVIP31BIcdqIHEbwJxhlzk2Q2z88lVruhhq0SAUJ0nqvPPGc8puM8Xp8I6gpl8d6CUATtW9/1YQhmyV3vV8Qq0BSEgI7P5kPbOT7M3lZbw59lvP5jDibnj2h5JI3peLTHtCq4GvOTxJvnZ4jVbKhhW3W8LTH6lCqi/5nuV39X/0UE9+lHdXISKUzRPloQ/eu7PjzSOEKzV6FWR/ZqbaHjs/nQdo4Pb2+GP8t4LQjxcWaPOf+9Krga85PEm4dnJpFJPM8VSXJiqOyda5I7TqeKWfPDBdG/vuvDI40X1xx/ea5qaOri5Hkdx7k6PpGPRrwmx55tlyC427CTnfcmGGesXxCYJP+K0i0ISQ62p664xc3NIM9RBUcfnyeIvfVdH0Qala8q/nk+C4RilycJ+APhbHXV8al8wP4wl8In7y3vuU8QdAxy4phI9F4VvLbfNtUvCENQgT1BGDIzyB5zUOLTxWZ7i9cKwvq7xlD9D0E1YXtvfU04RZp2zi2BNUqOWv4gFj6F6SRqn+QAafdGQfidkxew73XBVcd9jSBofMaYpgfekDdXxL3O8QiCOdDEZ1JSfM4edX4EWMDOjxivXd/br0caJTTMh7Whk6NZQ5UHtmn5u8IKreaTv7duQQQC3xkhiEAAEIIIBAAhiEAAEIIIBAAhiEAA8BcP4PGhxgBB3gAAAABJRU5ErkJggg==" InformativeScreenshot="bd7c886806654336053a4bbed0cf63aa.png" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector" Version="V1" Visibility="Interactive" />
+                    </uix:NCheckState.Target>
+                  </uix:NCheckState>
+                </ActivityFunc>
+              </ui:RetryScope.Condition>
+            </ui:RetryScope>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="160, 160, 781, 785" FilePath="doubleui.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAFtSURBVFhH7dXNSsNAFIbhKCKKiCKit+q/FetCcC0EXAribYh4CyZxnwvIf7I5ckrGpEMmMzkH0yhz4MVSann4sqhjz569/3J39w8wpWpWc10f+q3e3j8W9b2uWc2Jfx6j55fXRX2va1Zz+GYYhpNICayqavTKslyqKAragvhlzsknORmGdeG0wEf36eevqA08nn/B0TyAw9sADm4C2J8FsDfzYffah50rH7YvPdi68GDz3IONMw/WTxug67ra2AsOxa21gCLVckYLqhJACm7Ignme8x4xBSeAuuUQpwWqEkAKDkNQ12JybCAFh5ksh2VZxnvEFBxmuqAWqEoAKTjMZDkRC0jBYQjqWkyO/YgpOMxkOSxNU96CFBxmuiAbSMFhJsuJWEAKDkNU12JybCAFh5kshyVJwgNSUy0o41YGNFluMsA+XBzHqwXqcCwg1v7RH/LzZYpjAcfAkYFj4aIoUgOnVM2yZ8/eHz/H+QYcnCQCIP+zCQAAAABJRU5ErkJggg==" InformativeScreenshot="0da51ed8e147ea2e150af3855b4cf764.png" Selector="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" />
+      </uix:NApplicationCard.TargetApp>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

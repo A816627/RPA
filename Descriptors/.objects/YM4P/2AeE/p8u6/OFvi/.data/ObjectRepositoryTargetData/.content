@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Mj8HXRERhke4lk3flHnF8A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpachallenge.com/movieSearch" CVScreenId="da916b3c-e903-40b5-b57b-1a8eb121ebb5" DesignTimeRectangle="930, 914, 30, 30" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='I' idx='2' /&gt;" Guid="8d428c45-086d-44ba-9793-e7fb018874d1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Rpa Challenge' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0732010782898a7e0c488f84acfbcc9d.png" xmlns="">0GR1cT8apkUi7Tpk1Y4fvMw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

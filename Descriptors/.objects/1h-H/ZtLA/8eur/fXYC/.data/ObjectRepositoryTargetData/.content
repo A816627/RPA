@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0XKIzAOGpE-2b5Gh2r1cBA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="fb0c087d-e423-4777-ab3a-f185d10b6bc3" CvElementArea="249, 200, 230, 52" CvType="Button" DesignTimeRectangle="249, 200, 230, 52" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="8f9b4e60-dda7-49d3-b444-8bd3be3d7017" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title='Test_11.txt - Notepad' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="fb0c087d-e423-4777-ab3a-f185d10b6bc3" CvElementArea="558, 152, 34, 35" CvType="Icon" DesignTimeRectangle="556, 150, 38, 39" ElementType="Icon" Guid="f79914d1-db7d-4d4d-93c1-89dcf1e6242b" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACYAAAAnCAYAAABjYToLAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAADUSURBVFhH7dXLCYUwEEZhy7E9S7MAe7Abl5FzYUDG1/xJFsKdwCFhAuHbZRjHsXyxwQ++UsLUEqb2H7B5nsu2bad5TV1hy7IUlp/XlDC1hKklTC1haglTC8H4/9Z1Pc19Udg0Tb83+Vv9nRWCgWK94SIwQxFnf2+FYBTBvcGiKArD6A33BFNQJMHoCXcHU1Ekw+gOdwWrQVEVjK5wHlaLomoYedwR1oKiJhgdcQZrRVEzjAwHxPYWFHWBkeEM1oKibjAC1wNFXWE9S5hawtQSpvZZ2A4B02TkhiiTNQAAAABJRU5ErkJggg==" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d914405f94c1d7d2ed0f81c85a71ad57.png" xmlns="">01rkdcpEoEk6WtrFv_zpzYQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

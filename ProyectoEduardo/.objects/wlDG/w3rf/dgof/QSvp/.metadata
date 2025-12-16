@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Enviar",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "QSvpkHJKXUKFhI0BRADEyg",
+  "Reference": "wtKbjXfFik-VzsYYfIXDZg/QSvpkHJKXUKFhI0BRADEyg",
+  "ParentRef": "wtKbjXfFik-VzsYYfIXDZg/dgofUiujM02eKOht0FSdWg",
+  "Created": "2025-10-23T08:43:33.7972557Z",
+  "Updated": "2025-10-23T08:43:33.7972557Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

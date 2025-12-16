@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="o91GHTHu_0aIf56St9OY0w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mail.google.com/mail/u/0" CVScreenId="f7fa3b70-83c7-4b4f-88fc-f65d08fe02ac" CvElementArea="490, 608, 1309, 347" CvType="InputBox" DesignTimeRectangle="516, 694, 1258, 128" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='undefined' tableRow='1' tag='TABLE' /&gt;&lt;webctrl aria-role='textbox' tableRow='1' tag='DIV' /&gt;" Guid="24f8c795-d499-41e1-8c56-a1cfdc205065" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Notificación Real - ihvamaroyanes@gmail.com - Gmail' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f7fa3b70-83c7-4b4f-88fc-f65d08fe02ac" CvElementArea="490, 608, 1309, 347" CvType="InputBox" DesignTimeRectangle="489, 607, 1313, 352" ElementType="InputBox" Guid="51b9e55c-5f94-497e-8340-7703f2b02da9" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c22cd41b60a13ce3b4bc38cf272cdf3f.png" xmlns="">0lXkwtUxCtEWaXIMZWEBmlA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

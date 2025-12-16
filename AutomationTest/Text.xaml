@@ -1,0 +1,142 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Text" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="Text_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Triggers</x:String>
+      <x:String>UiPath.Platform.Triggers</x:String>
+      <x:String>UiPath.Platform.Triggers.Scope</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Triggers</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Text" sap:VirtualizedContainerService.HintSize="640.6666666666666,1010" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="554,987.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Untitled - Notepad" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="520,904.6666666666666" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" OpenMode="IfNotOpen" ScopeGuid="858a74e3-9841-4348-98e3-01236a1688a7" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,610.5" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:InterruptibleWhile CurrentIndex="{x:Null}" Condition="True" DisplayName="While" sap:VirtualizedContainerService.HintSize="452,550.5" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
+                <ui:InterruptibleWhile.Body>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,428" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'RichEditD2DPT(1)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,253.5" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="858a74e3-9841-4348-98e3-01236a1688a7" Text=" " Version="V5">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable ContentHash="IrNCQ0_6DE-VKdEOLnU1oQ" DesignTimeRectangle="12, 148, 1269, 914" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='RichEditD2DPT' /&gt;" Guid="377ddc3a-1bfb-41e4-9b01-f5bcd340c548" InformativeScreenshot="958036c20c1e6628ce53b56901ff32a8.png" Reference="X2iYKOVWGk6yWpEp5bK3mw/wBKI6RbDWUulfeyZhtKrBw" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title='Untitled - Notepad' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                      </uix:NTypeInto.Target>
+                    </uix:NTypeInto>
+                    <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="416,114.5" sap2010:WorkflowViewState.IdRef="Delay_1" />
+                  </Sequence>
+                </ui:InterruptibleWhile.Body>
+              </ui:InterruptibleWhile>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="319, 0, 1293, 1138" ContentHash="65ahnTgFmk-UoIxq6N2mXw" FilePath="Microsoft.WindowsNotepad_8wekyb3d8bbwe!App" IconBase64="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" InformativeScreenshot="c281b81ac404b42173f557e25736ecbb.png" Reference="X2iYKOVWGk6yWpEp5bK3mw/laJO-l0l6EiAzz48iBfCEg" Selector="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title='*Untitled - Notepad' /&gt;" Version="V2" />
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+    </Sequence>
+  </Sequence>
+</Activity>

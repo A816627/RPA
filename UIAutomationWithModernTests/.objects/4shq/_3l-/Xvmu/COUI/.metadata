@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Label 'Vídeos'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "COUIxobRIkKTgddI3wvXLw",
+  "Reference": "BIX4flyYZEGMB-s5aaylkQ/COUIxobRIkKTgddI3wvXLw",
+  "ParentRef": "BIX4flyYZEGMB-s5aaylkQ/XvmuFtSyDUuN7vz1Z2oGaA",
+  "Created": "2025-09-19T10:52:32.9753178Z",
+  "Updated": "2025-09-19T10:52:32.9753178Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

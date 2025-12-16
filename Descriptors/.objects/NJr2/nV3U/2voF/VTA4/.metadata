@@ -1,0 +1,14 @@
+﻿{
+  "Name": "David A Alvarado",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "VTA4c79t-kyfzV401tlaBQ",
+  "Reference": "MUENbd10rUKHiMOKKaV0hw/VTA4c79t-kyfzV401tlaBQ",
+  "ParentRef": "MUENbd10rUKHiMOKKaV0hw/2voFXaFq7UWdv7CivgiLZg",
+  "Created": "2025-09-30T12:23:35.3054469Z",
+  "Updated": "2025-09-30T12:23:35.3054469Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

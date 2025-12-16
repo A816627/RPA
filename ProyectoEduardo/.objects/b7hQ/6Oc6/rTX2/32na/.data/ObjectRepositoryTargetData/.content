@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="AytLCLNjwEaQeifRkPkGLg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mail.google.com/mail/u/0" CVScreenId="22fe39b7-dbd9-4acf-bc65-a94cb8316356" CvTextArea="506, 491, 1294, 24" CvTextArgument="yo Notificación Falsa - Body Amaro Yanes Cabrera 8:58" CvType="Text" DesignTimeRectangle="395, 471, 1428, 60" ElementType="TableRow" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='grid' tag='TABLE' /&gt;&lt;webctrl tag='TR' /&gt;" Guid="7d444229-3900-4aa2-8843-c0fd0ea7c2a4" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Recibidos (1.129) - ihvamaroyanes@gmail.com - Gmail' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="bca635f563fc3e2fca54d1309ce29281.png" xmlns="">0rQHfGNa4CkWZylsTQ9M4ww</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

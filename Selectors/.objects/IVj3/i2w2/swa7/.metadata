@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome NSE - National Stock Exchange of India",
+  "Type": "Screen",
+  "Id": "swa73eCDb0uBFLr0nCo8Jg",
+  "Reference": "dq0qAj6FF0C9hHIiJtE1-A/swa73eCDb0uBFLr0nCo8Jg",
+  "ParentRef": "dq0qAj6FF0C9hHIiJtE1-A/i2w2JRUnq0KtfOL9vvzZEw",
+  "Created": "2025-09-30T13:46:47.760239Z",
+  "Updated": "2025-09-30T13:46:47.760239Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

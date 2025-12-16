@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Nv0eTyJmlka9WhrsC46lJA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="testautomationpractice.blogspot.com" CVScreenId="e5e06e38-ad76-4d69-b172-729cea0c595a" CvElementArea="656, 748, 262, 41" CvType="InputBox" DesignTimeRectangle="659, 749, 258, 37" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='txtDate' tag='INPUT' type='text' class='hasDatepicker' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="1503fd3b-da28-4c82-815a-4f615b9512a1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Automation Testing Practice' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e5e06e38-ad76-4d69-b172-729cea0c595a" DesignTimeRectangle="372, 758, 737, 37" ElementType="Text" FullSelectorArgument="&lt;webctrl idx='2' parentid='post-body-1307673142697428135' tag='P' /&gt;" Guid="bbf6a0df-57b6-4fe8-898b-c8abc62c41b3" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6bf8a7d8c4a61de99eef416bf90172fb.png" xmlns="">01iASZ6pjJkytQ5wKXe0XXw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

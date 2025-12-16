@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NyVLafVil0mEHfmU-aieoQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="bseindia.com/sensex/code/16" CVScreenId="03df013d-2e1f-4e5c-bbfb-ed499f27c127" DesignTimeRectangle="29, 721, 132, 41" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='tdssp' tag='STRONG' /&gt;" Guid="9aa36eb9-a4d3-4a22-92ab-0017b8a4db50" ScopeSelectorArgument="&lt;html app='chrome.exe' title='BSE Sensex - Live Sensex and Stock Values' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6352048664e6f1d6fe678048caf0bb36.png" xmlns="">0EZB9m8UrwE2d5HfUs-FYfg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

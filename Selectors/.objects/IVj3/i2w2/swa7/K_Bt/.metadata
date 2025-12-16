@@ -1,0 +1,14 @@
+﻿{
+  "Name": "80,267.62",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "K_Bt53FgY0qiy6YLlTHDkg",
+  "Reference": "dq0qAj6FF0C9hHIiJtE1-A/K_Bt53FgY0qiy6YLlTHDkg",
+  "ParentRef": "dq0qAj6FF0C9hHIiJtE1-A/swa73eCDb0uBFLr0nCo8Jg",
+  "Created": "2025-09-30T13:55:29.9434917Z",
+  "Updated": "2025-09-30T13:55:29.9434917Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

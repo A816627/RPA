@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="k7C2ZlpdIEi1B-R4AX7UjA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/invoices/search" CVScreenId="64ff0453-a26d-47c9-b70b-93833ba94254" DesignTimeRectangle="468, 542, 485, 34" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='invoiceNumber' tag='INPUT' /&gt;" Guid="2574fb0a-d666-4889-8e11-266493ba7b87" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Search' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="64ff0453-a26d-47c9-b70b-93833ba94254" DesignTimeRectangle="468, 517, 110, 20" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Invoice Number:' tag='LABEL' /&gt;" Guid="24032c2c-45b5-461c-8e02-43db692dacd1" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c541edf86b5f62ece63c326bc7e4c25a.png" xmlns="">0OSLurHfQkkS_u2Iu3yoXWg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

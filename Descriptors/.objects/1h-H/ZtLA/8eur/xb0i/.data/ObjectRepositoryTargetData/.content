@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="56hReRleIESCwc7Cnt8EmA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="fb0c087d-e423-4777-ab3a-f185d10b6bc3" CvElementArea="640, 200, 140, 55" CvType="Button" DesignTimeRectangle="640, 200, 140, 55" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="aa44b2e9-cbff-4ebc-97b9-89459fc2a417" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title='Test_11.txt - Notepad' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="81ae28bb-7cea-46f8-b133-cb885509ca27" CvElementArea="679, 151, 34, 33" CvType="Icon" DesignTimeRectangle="677, 149, 38, 37" ElementType="Icon" Guid="b53ae1e6-653f-4290-bd91-8297ac89e20d" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACYAAAAlCAYAAAAuqZsAAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAFKSURBVFhH7ZaxDYMwEAAzDnOwBvOwAhOwAANQ01JS0lFSUjq6SC+FJ+C8MRJK/NJJIXmZkz/2/yPLMndHHvqLu5DErCQxK0nMyv+JlWXp2rZ1TdO4PM83v/uILobEOI7uPZZlcXVdb3KPiC7Wdd1Lhp3iuSgKN03TS47POn8PrxgvoCTfgkDf96s1ECKGYVjlivwnvGK8yBq8VK/zKVhb5wleMSuUbZ7n1R+enSGqqtrk7xFdjNNIIMfOUVaCA6Fzj4guBsjJyaRcCFqvjEvEYpDErCQxK78lxtGX9iN3FFeEzjtDkJjcUVyeCHKZEjHlzGK0FeK9AbODyNGOdH4oXrG9Jq7z2DlrnGrieuxhdCH0bEVZpf18y6mxR4MQApRN5GR6YEjU+aGYxYAxWZeYA2Ft1EcEiQESUuaYp1EIFruaJGYliVm5rdgT3MQ8Ivi4HswAAAAASUVORK5CYII=" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b9e85d974b695b328075ee5c8137d9fd.png" xmlns="">0KPWuXWjxWkGqBGmrerT9hg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
